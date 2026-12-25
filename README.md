@@ -93,7 +93,7 @@ I enjoy exploring different areas of computer science, experimenting with new te
       </a>
     </td>
     <td>
-      <a href="https://github.com/MasterBlaster07](https://github.com/shaunakmacm4-spec">
+      <a href="https://github.com/shaunakmacm4-spec">
         <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" />
       </a>
     </td>
