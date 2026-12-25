@@ -105,10 +105,7 @@ I enjoy exploring different areas of computer science, experimenting with new te
   </tr>
 </table>
 
-<p align="center">
-  <b>💬 Always open to new ideas, collaborations and opportunities!</b>
-</p>
 
-**"Stay curious. Keep building. Never stop exploring."**
+**"Stay curious."**
 
-Thanks for visiting my profile! 🚀
+Thanks for visiting my profile!
