@@ -80,23 +80,30 @@ I enjoy exploring different areas of computer science, experimenting with new te
   <i>Feel free to connect, collaborate, or just say hello!</i>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shaunak-shedge-b607b2458/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/shaunak_2007/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MasterBlaster07">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:shaunakmacm4@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://www.linkedin.com/in/shaunak-shedge-b607b2458/">
+        <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+      </a>
+    </td>
+    <td>
+      <a href="https://www.instagram.com/shaunak_2007/">
+        <img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/MasterBlaster07">
+        <img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" />
+      </a>
+    </td>
+    <td>
+      <a href="mailto:shaunakmacm4@gmail.com">
+        <img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <b>💬 Always open to new ideas, collaborations and opportunities!</b>
