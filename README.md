@@ -73,14 +73,6 @@ I enjoy exploring different areas of computer science, experimenting with new te
 
 ---
 
-## 📊 GitHub Profile
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MasterBlaster07&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MasterBlaster07&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</p>
-
----
 
 ## 🌐 Connect With Me
 
