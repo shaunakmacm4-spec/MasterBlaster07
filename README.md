@@ -74,28 +74,33 @@ I enjoy exploring different areas of computer science, experimenting with new te
 ---
 
 
-## 🌐 Connect With Me
+## 🌐 Let's Connect
 
-<p align="left">
+<p align="center">
+  <i>Feel free to connect, collaborate, or just say hello!</i>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/shaunak-shedge-b607b2458/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
+  &nbsp;
   <a href="https://www.instagram.com/shaunak_2007/">
     <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
+  &nbsp;
   <a href="https://github.com/MasterBlaster07">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="mailto:shaunakmacm4@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
-📧 **Email:** [shaunakmacm4@gmail.com](mailto:shaunakmacm4@gmail.com)
-
----
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MasterBlaster07&label=PROFILE%20VIEWS&color=0e75b6&style=flat" />
+  <b>💬 Always open to new ideas, collaborations and opportunities!</b>
 </p>
-
 ### ✨ A little reminder
 
 **"Stay curious. Keep building. Never stop exploring."**
